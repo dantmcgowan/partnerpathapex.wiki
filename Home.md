@@ -1,0 +1,88 @@
+# PartnerPath SFDC Integration 
+## Connected App 
+
+In order to communication from [Salesforce] back to [PartnerPath], a **Connected App** needs to be configured. If you follow the steps below your [Salesforce] implementation Objects will be able to synchronize with their [PartnerPath] equivalents:
+  
+> 1\. Acquire your [Username and Security Token]
+
+> 2\. Navigate to **Setup** and then **ManageApps**
+
+![](web/demopath/sfdc/setup.png?raw=true)
+
+> 3\. Navigate to **Connected Apps**; select *New*
+
+![](web/demopath/sfdc/connected-intro.png?raw=true)
+
+> 4\. Fill out **Connected App** details then *Save*
+
+![](web/demopath/sfdc/connected.png?raw=true)
+
+> 5\. Multiple items:
+>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5\.1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Take note of **Consumer Key** <br/>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5\.2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Reveal and take note of **Consumer Secret** <br/>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5\.3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Whitelist IP addresses that will you <br/>
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;will be using for development </br>
+
+![](web/demopath/sfdc/connected-detail.png?raw=true)
+
+> 6\. On left panel select **Security Controls>Remote Site Settings**
+ 
+![](web/demopath/sfdc/left-security.png?raw=true)
+
+> 7\. On All Remote Sites panel select *New Remote Site*
+ 
+![](web/demopath/sfdc/new-remote-site.png?raw=true)
+
+> 8\. Enter [PartnerPath] [REST] services endpoint url
+ 
+![](web/demopath/sfdc/remote-site.png?raw=true)
+
+> 8\. Enter [PartnerPath] [REST] services endpoint url
+ 
+![](web/demopath/sfdc/remote-site.png?raw=true)
+
+> 9\. Custom Fields on [Salesforce] Objects
+>
+> Custom fields for each [Salesforce] Object that will be synced in [PartnerPath] need to have a custom field to hold the [PartnerPath] unique identifier.
+> We will use Opportunity to demostrate. First on left panel select **Customize>Opportunities**
+
+![](web/demopath/sfdc/left-customize.png?raw=true)
+
+> 10\. Select **Add a custom fields to opportunities**
+ 
+![](web/demopath/sfdc/add-custom.png?raw=true)
+
+> 11\. Choose the *Text* field type
+ 
+![](web/demopath/sfdc/field-custom.png?raw=true)
+
+> 12\. Edit label, name, length and designate as **External ID**
+ 
+![](web/demopath/sfdc/edit-custom.png?raw=true)
+
+> 13\. If needed: Perform steps 10\. thru 12\. for other objects<br/>
+
+> Do this for each object type needing sync in [PartnerPath] <br/>
+
+> 14\. You are done!
+
+## Development/Contact
+[Dan McGowan]
+
+<sub>[PartnerPath] &copy; 2015</sub>
+
+[Dan McGowan]:<mailto:dmcgowan@partner-path.com>
+[account]:https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_account.htm#topic-title
+[opportunity]:https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_opportunity.htm#topic-title
+[contact]:https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_contact.htm#topic-title
+[lead]:https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_lead.htm#topic-title
+[custom objects]:https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_custom_objects.htm
+[partnerpath]:http://demopath.test.amazonconsulting.com/api/v1/
+[salesforce]:http://salesforce.com
+[rest]:http://www.restapitutorial.com/lessons/whatisrest.html
+[apex]:https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/
+[apex trigger]:https://bitbucket.org/partnerpath/hammerhead/src/421b3f4f3b8d3fbe83ec00a877eaafe7200f9758/offsite/apex/triggers/PPDealUpdate.apxt?at=master
+[apex class]: https://bitbucket.org/partnerpath/hammerhead/src/136d22e69de196a8ff672cc8a82895af96c23497/offsite/apex/classes/PartnerPathREST.apxc?at=master
+[apex tutorial]: https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_qs_HelloWorld.htm
+[username and security token]: https://help.salesforce.com/apex/HTViewHelpDoc?id=user_security_token.htm
