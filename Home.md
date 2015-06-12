@@ -1,5 +1,5 @@
 # PartnerPath SFDC Integration 
-## Connected App 
+## Configurting a **Connected App** 
 
 In order to communication from [Salesforce] back to [PartnerPath], a **Connected App** needs to be configured. If you follow the steps below your [Salesforce] implementation Objects will be able to synchronize with their [PartnerPath] equivalents:
   
@@ -7,15 +7,15 @@ In order to communication from [Salesforce] back to [PartnerPath], a **Connected
 
 > 2\. Navigate to **Setup** and then **ManageApps**
 
-![](web/demopath/sfdc/setup.png?raw=true)
+![](https://github.com/dantmcgowan/partnerpathapex/blob/master/src/images/setup.png?raw=true)
 
 > 3\. Navigate to **Connected Apps**; select *New*
 
-![](web/demopath/sfdc/connected-intro.png?raw=true)
+![](https://github.com/dantmcgowan/partnerpathapex/blob/master/src/images/connected-intro.png?raw=true)
 
 > 4\. Fill out **Connected App** details then *Save*
 
-![](web/demopath/sfdc/connected.png?raw=true)
+![](https://github.com/dantmcgowan/partnerpathapex/blob/master/src/images/connected.png?raw=true)
 
 > 5\. Multiple items:
 >
@@ -24,42 +24,42 @@ In order to communication from [Salesforce] back to [PartnerPath], a **Connected
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5\.3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Whitelist IP addresses that will you <br/>
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;will be using for development </br>
 
-![](web/demopath/sfdc/connected-detail.png?raw=true)
+![](https://github.com/dantmcgowan/partnerpathapex/blob/master/src/images/connected-detail.png?raw=true)
 
 > 6\. On left panel select **Security Controls>Remote Site Settings**
  
-![](web/demopath/sfdc/left-security.png?raw=true)
+![](https://github.com/dantmcgowan/partnerpathapex/blob/master/src/images/left-security.png?raw=true)
 
 > 7\. On All Remote Sites panel select *New Remote Site*
  
-![](web/demopath/sfdc/new-remote-site.png?raw=true)
+![](https://github.com/dantmcgowan/partnerpathapex/blob/master/src/images/new-remote-site.png?raw=true)
 
 > 8\. Enter [PartnerPath] [REST] services endpoint url
  
-![](web/demopath/sfdc/remote-site.png?raw=true)
+![](https://github.com/dantmcgowan/partnerpathapex/blob/master/src/images/remote-site.png?raw=true)
 
 > 8\. Enter [PartnerPath] [REST] services endpoint url
  
-![](web/demopath/sfdc/remote-site.png?raw=true)
+![](https://github.com/dantmcgowan/partnerpathapex/blob/master/src/images/remote-site.png?raw=true)
 
 > 9\. Custom Fields on [Salesforce] Objects
 >
 > Custom fields for each [Salesforce] Object that will be synced in [PartnerPath] need to have a custom field to hold the [PartnerPath] unique identifier.
-> We will use Opportunity to demostrate. First on left panel select **Customize>Opportunities**
+> We will use Opportunity to demonstrate. First on left panel select **Customize>Opportunities**
 
-![](web/demopath/sfdc/left-customize.png?raw=true)
+![](https://github.com/dantmcgowan/partnerpathapex/blob/master/src/images/left-customize.png?raw=true)
 
 > 10\. Select **Add a custom fields to opportunities**
  
-![](web/demopath/sfdc/add-custom.png?raw=true)
+![](https://github.com/dantmcgowan/partnerpathapex/blob/master/src/images/add-custom.png?raw=true)
 
 > 11\. Choose the *Text* field type
  
-![](web/demopath/sfdc/field-custom.png?raw=true)
+![](https://github.com/dantmcgowan/partnerpathapex/blob/master/src/images/field-custom.png?raw=true)
 
 > 12\. Edit label, name, length and designate as **External ID**
  
-![](web/demopath/sfdc/edit-custom.png?raw=true)
+![](https://github.com/dantmcgowan/partnerpathapex/blob/master/src/images/edit-custom.png?raw=true)
 
 > 13\. If needed: Perform steps 10\. thru 12\. for other objects<br/>
 
