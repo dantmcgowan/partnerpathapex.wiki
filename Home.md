@@ -1,5 +1,5 @@
 # PartnerPath SFDC Integration 
-## Configurting a **Connected App** 
+## Configuring a **Connected App** 
 
 In order to communication from [Salesforce] back to [PartnerPath], a **Connected App** needs to be configured. If you follow the steps below your [Salesforce] implementation Objects will be able to synchronize with their [PartnerPath] equivalents:
   
