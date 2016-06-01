@@ -1,9 +1,9 @@
 # PartnerPath SFDC Integration 
 ## Configuring a **Connected App** 
 
-In order to communicate between [Salesforce] and [PartnerPath], a **Connected App** needs to be configured. If you follow the steps below your [Salesforce] implementation Objects will be able to be synchronized with their [PartnerPath] equivalents.
+In order to communicate between [PartnerPath] and [Salesforce], a **Connected App** needs to be configured. If you follow the steps below your [Salesforce] implementation Objects will be able to be synchronized with their [PartnerPath] equivalents.
 
-For two-way communication (updates in the [PartnerPath] => [Salesforce] direction and updates in the [Salesforce] => [PartnerPath] direction follow all of these steps. If only one-way communication is needed (updates in the [PartnerPath] => [Salesforce] direction) you can omit steps 6. 7. and 8. :
+For two-way communication (updates in the [PartnerPath] => [Salesforce] direction and updates in the [Salesforce] => [PartnerPath] direction) follow all of these steps. If only one-way communication is needed (updates in the [PartnerPath] => [Salesforce] direction) you can omit steps 6. 7. and 8. :
   
 > 1\. Acquire your [Username and Security Token]
 
