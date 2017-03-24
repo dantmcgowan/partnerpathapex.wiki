@@ -69,7 +69,7 @@ For two-way communication (updates in the [PartnerPath] => [Salesforce] directio
 ## Development/Contact
 [Dan McGowan]
 
-<sub>[PartnerPath] &copy; 2015</sub>
+<sub>[PartnerPath] &copy; 2017</sub>
 
 [Dan McGowan]:<mailto:dmcgowan@partner-path.com>
 [account]:https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_objects_account.htm#topic-title
