@@ -66,7 +66,7 @@ For two-way communication (updates in the [PartnerPath] => [Salesforce] directio
 
 > 14\. Refreshing [PartnerPath] from SFDC
 
-Identify the fields you want to persist in PartnerPath and the counterparts they map to in SFDC. We have documents that identify the mapping, it is a matter of deciding what fields in particular need to persist changes on the SFDC side. Typically it is at least Deal.workflow_status and any others you may deem important. I purposely chose the Demopath example for this as it maps to Opportunity instead of Lead so there should be no confusion with regard to the Misys implementation. This is an example from our Demopath (not Misys) implementation:
++Identify the fields you want to persist in PartnerPath and the counterparts they map to in SFDC. We have documents that identify the mapping, it is a matter of deciding what fields in particular need to persist changes on the SFDC side. Typically it is at least Deal.workflow_status and any others you may deem important. I purposely chose the Demopath example for this as it maps to Opportunity instead of Lead so there should be no confusion with regard to the Misys implementation. This is an example from our Demopath (not Misys) implementation:
 
 | SFDC                                      | PartnerPath                |
 |:------------------------------------------|:---------------------------| 
@@ -76,19 +76,25 @@ Identify the fields you want to persist in PartnerPath and the counterparts they
 | Opportunity.CloseDate                     | Deal.estimated_close_date  |
 | Opportunity.DeliveryInstallationStatus__c | Deal.workflow_status       |
 
-Create a _Custom Setting_ object in SFDC. This will enable you to seamlessly move from sandbox to production without needing a code change for credentials. This Custom Setting should have three attributes: *Name*, *Token__c* and *Endpoint__c*. There should be two instances of the Custom Setting: Acceptance (Sandbox) and Production.
++Create a _Custom Setting_ object in SFDC. This will enable you to seamlessly move from sandbox to production without needing a code change for credentials. This Custom Setting should have three attributes: *Name*, *Token__c* and *Endpoint__c*. There should be two instances of the Custom Setting: Acceptance (Sandbox) and Production.
 
-<p align="center">
-<h6>Acceptance (Sandbox)</h6>
-</p>
+<h6 align="center">Acceptance (Sandbox)</h6>
 
-| Attribute                                 | Value                      |
-|:------------------------------------------|:---------------------------| 
-| CustomSetting.Name                        | Deal.close_probability     |
-| CustomSetting.Token__c                    | Deal.lead_name             |
-| CustomSetting.Endpoint__c                 | Deal.revenue_license       |
+| Attribute                                 | Value                                              |
+|:------------------------------------------|:---------------------------------------------------| 
+| CustomSetting.Name                        | Acceptance                                         |
+| CustomSetting.Token__c                    | 0800a2d82e9b18eb9b150fce42de5152                   |
+| CustomSetting.Endpoint__c                 | http://demopath.heroku.accept.partnerpath.net/api/ |
 
+<h6 align="center">Production</h6>
 
+| Attribute                                 | Value                             |
+|:------------------------------------------|:----------------------------------| 
+| CustomSetting.Name                        | Production                        |
+| CustomSetting.Token__c                    | bb61d2e17fe81135b984b75a64e5948c  |
+| CustomSetting.Endpoint__c                 | http://demo.partner-path.com/api/ |
+
++Create your A
 ## Development/Contact
 [Dan McGowan]
 
