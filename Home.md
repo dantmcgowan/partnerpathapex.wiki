@@ -66,7 +66,7 @@ For two-way communication (updates in the [PartnerPath] => [Salesforce] directio
 
 > 14\. Refreshing [PartnerPath] from SFDC
 
-+Identify the fields you want to persist in PartnerPath and the counterparts they map to in SFDC. We have documents that identify the mapping, it is a matter of deciding what fields in particular need to persist changes on the SFDC side. Typically it is at least Deal.workflow_status and any others you may deem important. I purposely chose the Demopath example for this as it maps to Opportunity instead of Lead so there should be no confusion with regard to the Misys implementation. This is an example from our Demopath (not Misys) implementation:
++ Identify the fields you want to persist in PartnerPath and the counterparts they map to in SFDC. We have documents that identify the mapping, it is a matter of deciding what fields in particular need to persist changes on the SFDC side. Typically it is at least Deal.workflow_status and any others you may deem important. I purposely chose the Demopath example for this as it maps to Opportunity instead of Lead so there should be no confusion with regard to the Misys implementation. This is an example from our Demopath (not Misys) implementation:
 
 | SFDC                                      | PartnerPath                |
 |:------------------------------------------|:---------------------------| 
@@ -76,7 +76,7 @@ For two-way communication (updates in the [PartnerPath] => [Salesforce] directio
 | Opportunity.CloseDate                     | Deal.estimated_close_date  |
 | Opportunity.DeliveryInstallationStatus__c | Deal.workflow_status       |
 
-+Create a _Custom Setting_ object in SFDC. This will enable you to seamlessly move from sandbox to production without needing a code change for credentials. This Custom Setting should have three attributes: *Name*, *Token__c* and *Endpoint__c*. There should be two instances of the Custom Setting: Acceptance (Sandbox) and Production.
++ Create a _Custom Setting_ object in SFDC. This will enable you to seamlessly move from sandbox to production without needing a code change for credentials. This Custom Setting should have three attributes: *Name*, *Token__c* and *Endpoint__c*. There should be two instances of the Custom Setting: Acceptance (Sandbox) and Production.
 
 <h6 align="center">Acceptance (Sandbox)</h6>
 
@@ -94,7 +94,15 @@ For two-way communication (updates in the [PartnerPath] => [Salesforce] directio
 | CustomSetting.Token__c                    | bb61d2e17fe81135b984b75a64e5948c  |
 | CustomSetting.Endpoint__c                 | http://demo.partner-path.com/api/ |
 
-+Create your A
++ Create your [Apex] Classes and Triggers
+
+[apex class] example
+
+[apex trigger] example
+
++ Add Test Coverage
+See [apex source] examples.
+
 ## Development/Contact
 [Dan McGowan]
 
@@ -110,7 +118,8 @@ For two-way communication (updates in the [PartnerPath] => [Salesforce] directio
 [salesforce]:http://salesforce.com
 [rest]:http://www.restapitutorial.com/lessons/whatisrest.html
 [apex]:https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/
-[apex trigger]:https://bitbucket.org/partnerpath/hammerhead/src/421b3f4f3b8d3fbe83ec00a877eaafe7200f9758/offsite/apex/triggers/PPDealUpdate.apxt?at=master
-[apex class]: https://bitbucket.org/partnerpath/hammerhead/src/136d22e69de196a8ff672cc8a82895af96c23497/offsite/apex/classes/PartnerPathREST.apxc?at=master
+[apex trigger]:https://github.com/dantmcgowan/partnerpathapex/blob/master/src/apex/triggers/PPDealUpdate.trigger
+[apex class]:https://github.com/dantmcgowan/partnerpathapex/blob/master/src/apex/classes/PartnerPathREST.cls
+[apex source]:https://github.com/dantmcgowan/partnerpathapex/tree/master/src/apex 
 [apex tutorial]: https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_qs_HelloWorld.htm
 [username and security token]: https://help.salesforce.com/apex/HTViewHelpDoc?id=user_security_token.htm
