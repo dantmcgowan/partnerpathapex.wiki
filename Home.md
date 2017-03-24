@@ -40,9 +40,6 @@ For two-way communication (updates in the [PartnerPath] => [Salesforce] directio
  
 ![](https://github.com/dantmcgowan/partnerpathapex/blob/master/src/images/remote-site.png?raw=true)
 
-> 8\. Enter [PartnerPath] [REST] services endpoint url
- 
-![](https://github.com/dantmcgowan/partnerpathapex/blob/master/src/images/remote-site.png?raw=true)
 
 > 9\. Custom Fields on [Salesforce] Objects
 >
