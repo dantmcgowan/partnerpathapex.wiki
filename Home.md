@@ -66,7 +66,7 @@ For two-way communication (updates in the [PartnerPath] => [Salesforce] directio
 
 > 14\. Refreshing [PartnerPath] from SFDC
 
-+ Identify the fields you want to persist in [PartnerPath] and the counterparts they map to in [SFDC]. We have documents that identify the mapping, it is a matter of deciding what fields in particular need to persist changes on the [SFDC] side. Typically it is at least *Deal.workflow_status* and any others you may deem important. I purposely chose the [Demopath] example for this as it maps to Opportunity instead of Lead so there should be no confusion with regard to _your_ implementation. This is an example from our Demopath (not _your_) implementation:
++ Identify the fields you want to persist in [PartnerPath] and the counterparts they map to in [SFDC]. We have documents that identify the mapping, it is a matter of deciding what fields in particular need to persist changes on the [SFDC] side. Typically it is at least *Deal.workflow_status* and any others you may deem important. This example [Demopath] maps to *Opportunity*. _Your_ implementation may map to *Lead* instead (adjust accordingly). This is an example from our Demopath (not _your_) implementation:
 
 | SFDC                                      | PartnerPath                |
 |:------------------------------------------|:---------------------------| 
@@ -96,12 +96,12 @@ For two-way communication (updates in the [PartnerPath] => [Salesforce] directio
 
 + Create your [Apex] Classes and Triggers
 
-[apex class] example
+[Apex Class] example
 
-[apex trigger] example
+[Apex Trigger] example
 
 + Add Test Coverage
-See [apex source] examples.
+See [Apex Source] examples.
 
 > 15\. ¡ All Done !
 
