@@ -76,6 +76,16 @@ Identify the fields you want to persist in PartnerPath and the counterparts they
 | Opportunity.CloseDate                     | Deal.estimated_close_date  |
 | Opportunity.DeliveryInstallationStatus__c | Deal.workflow_status       |
 
+Create a _Custom Setting_ object in SFDC. This will enable you to seamlessly move from sandbox to production without needing a code change for credentials. This Custom Setting should have three attributes: *Name*, *Token__c* and *Endpoint__c*. There should be two instances of the Custom Setting: Acceptance (Sandbox) and Production.
+
+<p align="center">
+###### Acceptance (Sandbox)
+</p>
+| Attribute                                 | Value                      |
+|:------------------------------------------|:---------------------------| 
+| CustomSetting.Name                        | Deal.close_probability     |
+| CustomSetting.Token__c                    | Deal.lead_name             |
+| CustomSetting.Endpoint__c                 | Deal.revenue_license       |
 
 
 ## Development/Contact
