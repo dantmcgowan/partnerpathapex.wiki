@@ -64,7 +64,19 @@ For two-way communication (updates in the [PartnerPath] => [Salesforce] directio
 
 > Do this for each object type needing sync in [PartnerPath] <br/>
 
-> 14\. You are done!
+> 14\. Refreshing [PartnerPath] from SFDC
+
+Identify the fields you want to persist in PartnerPath and the counterparts they map to in SFDC. We have documents that identify the mapping, it is a matter of deciding what fields in particular need to persist changes on the SFDC side. Typically it is at least Deal.workflow_status and any others you may deem important. I purposely chose the Demopath example for this as it maps to Opportunity instead of Lead so there should be no confusion with regard to the Misys implementation. This is an example from our Demopath (not Misys) implementation:
+
+| SFDC                                      | PartnerPath                |
+| ----------------------------------------- |:--------------------------:| 
+| Opportunity.Probability                   | Deal.close_probability     |
+| Opportunity.Name                          | Deal.lead_name             |
+| Opportunity.Amount                        | Deal.revenue_license       |
+| Opportunity.CloseDate                     | Deal.estimated_close_date  |
+| Opportunity.DeliveryInstallationStatus__c | Deal.workflow_status       |
+
+
 
 ## Development/Contact
 [Dan McGowan]
