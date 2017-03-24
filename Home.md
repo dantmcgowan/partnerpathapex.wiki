@@ -79,8 +79,9 @@ Identify the fields you want to persist in PartnerPath and the counterparts they
 Create a _Custom Setting_ object in SFDC. This will enable you to seamlessly move from sandbox to production without needing a code change for credentials. This Custom Setting should have three attributes: *Name*, *Token__c* and *Endpoint__c*. There should be two instances of the Custom Setting: Acceptance (Sandbox) and Production.
 
 <p align="center">
-###### Acceptance (Sandbox)
+<h6>Acceptance (Sandbox)</h6>
 </p>
+
 | Attribute                                 | Value                      |
 |:------------------------------------------|:---------------------------| 
 | CustomSetting.Name                        | Deal.close_probability     |
